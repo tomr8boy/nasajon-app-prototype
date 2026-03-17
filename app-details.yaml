@@ -1,0 +1,20 @@
+name: App Treinamento Nasajon
+authPageInfo:
+  homePageNodeKeyRef:
+    key: Scaffold_oyt2snor
+  signInPageNodeKeyRef:
+    key: Scaffold_c5sfqxhf
+appSettings:
+  downloadUnusedAssets: true
+  advancedSettings:
+    webBuildSettings: {}
+routingSettings:
+  enableRouting: true
+  enableFirebaseDynamicLinks: false
+  pagesAreSubroutesOfRoot: false
+initialPageKeyRef:
+  key: Scaffold_oyt2snor
+allAppNames:
+  appNames:
+    PROD:
+      packageName: com.mycompany.apptreinamentonasajon

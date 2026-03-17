@@ -1,0 +1,17 @@
+fields:
+  - parameter:
+      identifier:
+        name: totapage
+        key: 36aza4fc
+      dataType:
+        scalarType: Integer
+      description: ""
+    persisted: true
+  - parameter:
+      identifier:
+        name: atualpage
+        key: paqqw0r7
+      dataType:
+        scalarType: Integer
+      description: ""
+    persisted: false

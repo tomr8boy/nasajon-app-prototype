@@ -1,0 +1,10 @@
+splashImage:
+  path: projects/app-treinamento-nasajon-j8k55j/assets/kko2cimx6unv/logo-principal-ngt.png
+  fit: FF_BOX_FIT_CONTAIN
+  dimensions:
+    width: {}
+    height: {}
+  backgroundColor:
+    value: "4278403999"
+  preLoadingColor:
+    value: "4278403999"
